@@ -58,3 +58,8 @@ Choose "Export palette" to download a PNG with a swatch and color code for each 
 
 
 **NOTE:** Submit bug reports or request for features at: [@ (opens in a new tab)](https://cigarettesprettysmokes.pages.dev/feedback/).
+
+
+<img width="3200" height="1130" alt="img_20261226_174129" src="https://github.com/user-attachments/assets/024ddd8a-b7be-471e-99a9-2f538246ad1a" />
+<img width="1080" height="2213" alt="Screenshot_20261226-171606~2" src="https://github.com/user-attachments/assets/2f6866ff-2a5f-4ec6-a409-9831dfd5d9cf" />
+<img width="1080" height="2211" alt="Screenshot_20261226-171533~2" src="https://github.com/user-attachments/assets/e7cf7778-23cc-4e52-b8f3-6dacad84d6e2" />
